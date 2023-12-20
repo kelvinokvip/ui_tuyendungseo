@@ -59,15 +59,15 @@
     "sweetalert2": "11.7.5"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "start:production": "serve -s build -l 9999",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "start:production": "node init && serve -s build -l 9999",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "install:clean": "rm -rf node_modules/ && rm -rf package-lock.json && npm install && npm start",
     "compile:scss": "sass src/assets/scss/argon-dashboard-pro-react.scss src/assets/css/argon-dashboard-pro-react.css",
     "minify:scss": "sass src/assets/scss/argon-dashboard-pro-react.scss src/assets/css/argon-dashboard-pro-react.min.css --style compressed",
-    "build:scss": "npm run compile:scss && npm run minify:scss && npm run map:scss"
+    "build:scss": "node init && npm run compile:scss && npm run minify:scss && npm run map:scss"
   },
   "eslintConfig": {
     "extends": "react-app"
